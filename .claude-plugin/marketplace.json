@@ -1,0 +1,12 @@
+{
+  "name": "rec-letter",
+  "owner": { "name": "rec-letter" },
+  "description": "Write and review recommendation letters in Claude Code.",
+  "plugins": [
+    {
+      "name": "rec-letter",
+      "source": "./",
+      "description": "Interview-based recommendation letter writing with four independent reviewers."
+    }
+  ]
+}
