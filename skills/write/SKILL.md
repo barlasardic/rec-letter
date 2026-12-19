@@ -59,7 +59,7 @@ Apply the fixes the confirmed facts support. Skip advice that would flatten the 
 2. **What changed**, in a few bullets, including any major advice you declined and why
 3. **Questions still open**, where a real detail would improve the letter
 
-Do not start another review round unless asked. If the recommender answers the open questions, update the letter with those facts.
+Do not start another review round unless asked. If the recommender answers the open questions, update the letter with those facts. If any rating is below 9, mention that `/rec-letter:revise` can strengthen the letter further.
 
 Save the final letter as `recommendation-letter-<student-first-name>.md` in the current folder, without overwriting an existing file, and say where it is. Offer a Word version.
 

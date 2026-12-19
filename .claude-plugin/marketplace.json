@@ -1,7 +1,7 @@
 {
   "name": "rec-letter",
   "owner": { "name": "rec-letter" },
-  "description": "Write and review recommendation letters in Claude Code.",
+  "description": "Write, review, and revise recommendation letters in Claude Code.",
   "plugins": [
     {
       "name": "rec-letter",

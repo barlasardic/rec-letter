@@ -6,6 +6,7 @@ A [Claude Code](https://claude.com/claude-code) plugin that helps teachers, coun
 |---|---|
 | `/rec-letter:write` | Interviews you about the student, drafts the letter, has it reviewed, and revises it once |
 | `/rec-letter:review` | Gives an existing letter four independent reviews and one merged report |
+| `/rec-letter:revise` | Asks for the missing details, rewrites the letter, and has it rated again, aiming for 9-10 out of 10 |
 
 It covers teacher, counselor, research/mentor, and scholarship or program letters.
 
@@ -49,7 +50,29 @@ You can also paste the letter. Your file is not changed.
 | Writing expert | Opening and ending, real scenes, a believable voice |
 | Topic specialist | Accuracy in the student's field, and how impressive the work really is |
 
-Each runs as a separate agent and does not see the others' opinions. The report shows four ratings from 1 to 5, what to keep, what to fix first, where the reviewers disagree, and questions only the recommender can answer.
+Each runs as a separate agent and does not see the others' opinions. The report shows four ratings out of 10, what to keep, what to fix first, where the reviewers disagree, and questions only the recommender can answer.
+
+| Rating | Meaning |
+|---|---|
+| 1-2 | Hurts the application |
+| 3-4 | Generic |
+| 5-6 | Solid but forgettable |
+| 7-8 | Strong |
+| 9-10 | Among the best they would read this year |
+
+## Strengthen a letter
+
+```
+/rec-letter:revise letter.md
+```
+
+1. It uses the latest review, or runs one first.
+2. It asks for the real details the reviewers found missing, a few questions at a time.
+3. It rewrites the letter around the strongest evidence.
+4. Four fresh reviewers rate the new version. They are not told the earlier ratings or the target.
+5. It repeats for up to three rounds, and stops early if the target is reached or only new facts would help.
+
+The target is not guaranteed. If the details are not there, it says so instead of inventing them. The result is saved as a new file; the original is not changed.
 
 ## Honesty and privacy
 
@@ -67,6 +90,7 @@ Each runs as a separate agent and does not see the others' opinions. The report 
 | `references/review-protocol.md` | How reviews are run and reported |
 | `agents/` | The four reviewers |
 | `skills/write/SKILL.md` | The interview and drafting steps |
+| `skills/revise/SKILL.md` | The target rating, questions, and revision rounds |
 
 ## Sources
 

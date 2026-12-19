@@ -11,6 +11,6 @@ Input: $ARGUMENTS
 2. Read `${CLAUDE_PLUGIN_ROOT}/references/style-guide.md` and `${CLAUDE_PLUGIN_ROOT}/references/review-protocol.md`.
 3. Work out the letter type, recommender's role, target, and field from the letter itself. Ask one short question only if the type or target is unclear and would change the review; otherwise state your assumption and go on.
 4. Follow the review protocol and give its report in chat.
-5. Do not edit the user's file. End by offering to revise it once they have answered the listed questions.
+5. Do not edit the user's file. End by offering `/rec-letter:revise`, which asks for the missing details, rewrites the letter, and has it rated again.
 
 Keep student details private: do not put them in web searches or send them to outside services.

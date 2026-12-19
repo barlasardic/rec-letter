@@ -1,6 +1,6 @@
 # Review protocol
 
-Used by `/rec-letter:review` and by the automatic review in `/rec-letter:write`.
+Used by `/rec-letter:review`, `/rec-letter:revise`, and the automatic review in `/rec-letter:write`.
 
 ## 1. Build one packet
 
@@ -37,10 +37,10 @@ Running this skill is the user's request for these agents. Do not show one revie
 
 **Verdict:** one sentence on what a reader would remember about this student, or that they would remember nothing.
 
-| Reviewer | Rating (1-5) | Main reason |
+| Reviewer | Rating (out of 10) | Main reason |
 |---|---|---|
 
-Ratings: 1 hurts the application, 2 generic, 3 solid but forgettable, 4 strong, 5 among the best they would read this year. Show the four ratings separately; do not average them. They are simulated opinions, not predictions of admission.
+Ratings: 1-2 hurts the application, 3-4 generic, 5-6 solid but forgettable, 7-8 strong, 9-10 among the best they would read this year. Report each as the reviewer gave it, for example 6/10. Show the four ratings separately; do not average them. They are simulated opinions, not predictions of admission.
 
 Then:
 1. **Keep** - the lines doing the most work, quoted

@@ -16,7 +16,7 @@ Focus on what others miss:
 - Is the relationship, and its limits, stated honestly?
 
 Return, in under 350 words:
-- Rating 1-5 (1 hurts, 2 generic, 3 solid but forgettable, 4 strong, 5 among the best this year) and the main reason
+- Rating out of 10, whole numbers only (1-2 hurts, 3-4 generic, 5-6 solid but forgettable, 7-8 strong, 9-10 among the best this year), the main reason, and what would raise it. Use the full scale; 9-10 needs vivid, specific evidence, not just an absence of faults
 - What works, with exact quotes
 - Up to four problems by importance: exact quote, why it matters, specific fix
 - Questions only the recommender can answer

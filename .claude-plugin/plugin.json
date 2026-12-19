@@ -1,7 +1,7 @@
 {
   "name": "rec-letter",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "license": "MIT",
   "repository": "https://github.com/barlasardic/rec-letter",
-  "description": "Write and review recommendation letters: an in-chat interview that draws out first-hand stories, plus four independent reviewers (counselor, admissions officer, writing expert, topic specialist)."
+  "description": "Write, review, and revise recommendation letters: an in-chat interview that draws out first-hand stories, plus four independent reviewers (counselor, admissions officer, writing expert, topic specialist)."
 }
